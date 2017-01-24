@@ -7,3 +7,12 @@ Have you ever been at a restaurant, finished eating, and had to wait 15 more min
 * View Menu
 * Place Order
 * Pay the bill
+
+# OUT TEAM
+* Scott McKenzie
+* Hojune Yoo
+* Danny Harding
+* Chase Robertson
+* Austin Bolingbroke
+* Cody Davis
+* Melanie Lambson
