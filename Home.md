@@ -1,6 +1,20 @@
 #DELIVERABLES
 [Deliverable 1: Our Wiki](https://github.com/scottymack/428-Restaurant/wiki)
 
+[Deliverable 2: Organization Chart] (https://github.com/scottymack/428-Restaurant/wiki/Deliverable-2:-Organization-Chart)
+
+[Deliverable 3: Project Requirements] (https://github.com/scottymack/428-Restaurant/wiki/Deliverable-3:-Project-Requirements)
+
+[Deliverable 4: Pert and Gantt Charts] (https://github.com/scottymack/428-Restaurant/wiki/Deliverable-4:-Pert-and-Gantt-Charts)
+
+[Deliverable 5: Design Document](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-5:-Design-Document)
+
+[Deliverable 6: Test Plan and Specification](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-1:-Test-Plan-and-Specification)
+
+[Deliverable 7: Code Review](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-7:-Code-Review)
+
+[Deliverable 8: Video report](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-8:-Video-Report)
+
 #OVERVIEW
 For restaurant goers who want better access to, or the ability to circumvent, a waiter/waitress.  InHouse is a mobile app that allows customers to order when ready, get help more quickly, and pay more timely.  Unlike the current situation where you simply wait on the waiter/waitress' time, our solution allows customers to work on their time frame.
 
