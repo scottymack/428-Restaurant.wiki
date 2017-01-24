@@ -9,10 +9,10 @@ Have you ever been at a restaurant, finished eating, and had to wait 15 more min
 * Pay the bill
 
 # OUR TEAM
-* Scott McKenzie
-* Hojune Yoo
-* Danny Harding
-* Chase Robertson
-* Austin Bolingbroke
-* Cody Davis
-* Melanie Lambson
+* Scott McKenzie - Project Manager, iOS Developer
+* Hojune Yoo - Chief Architect, Database Designer 
+* Danny Harding - UX/UI Engineer, iOS Developer
+* Chase Robertson - Tools Specialist, iOS Developer
+* Austin Bolingbroke - Quality Assurance, Web Developer
+* Cody Davis - Technical Writer, iOS Developer
+* Melanie Lambson - Secretary, UX/UI Design, iOS Developer
