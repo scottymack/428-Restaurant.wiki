@@ -8,7 +8,7 @@ Have you ever been at a restaurant, finished eating, and had to wait 15 more min
 * Place Order
 * Pay the bill
 
-# OUT TEAM
+# OUR TEAM
 * Scott McKenzie
 * Hojune Yoo
 * Danny Harding
