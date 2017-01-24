@@ -1,3 +1,6 @@
+#DELIVERABLES
+[Deliverable 1: Our Wiki](https://github.com/scottymack/428-Restaurant/wiki)
+
 #OVERVIEW
 For restaurant goers who want better access to, or the ability to circumvent, a waiter/waitress.  InHouse is a mobile app that allows customers to order when ready, get help more quickly, and pay more timely.  Unlike the current situation where you simply wait on the waiter/waitress' time, our solution allows customers to work on their time frame.
 
