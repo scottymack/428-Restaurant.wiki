@@ -4,37 +4,76 @@
 
 ### Background
 
+InHouse is a mobile platform for restaurants that allows customers to check in to a location and have the complete restaurant experience from their mobile device. When customers check into a restaurant they can see a full menu, order food, and pay their bill all with InHouse. Restaurants will also use InHouse's cloud based web platform to manage their menus, view open tickets, and receive customer comments. InHouse moves the point of sale from large cash registers directly to the customer's mobile device, reducing the need for expensive or complicated equipment. 
+
 ### Objectives
+
+* Reduce customer wait time
+* Enjoyable menu interaction
+* Easy waiter interactions
+* Customizable menu creation options
+* Seamless ticket management system
+* Quick and easy payments
 
 ## Functional Requirements
 
->If new requirements are proposed, rejected, and resurface later—with ongoing debates
-about whether they belong in the system—your scope definition is probably inadequate.
-
 ### Major Features
 
->The ultimate symptom of vague requirements is that developers have to ask the analyst or
-customers many questions, or they have to guess about what is really intended. 
+**App:**
+* Customer Sign Up and Login  
+* Lists Available Restaurants  
+* Check In At the Restaurant You Are At  
+* View Menu    
+* Order From the Menu    
+* Message or Call For Your Waiter    
+* View Your Current Order and Bill   
+* Pay Your Bill  
+
+**Web:**
+* Restaurant Sign Up and Login
+* Add Items to Menu
+* Add Customer to Bill and Table
+* View Messages Sent to Waiter
+* View Open Orders
+* Close Out and Process Customer Tickets
+
+**Future Versions:**
+* Restaurant Reviews
+* Restaurant Info Page
+* Reservation System
 
 ### Use Cases
 
->Use case: “A sequence of actions a system
-performs that yields an observable result of
-value to a particular actor”
+**App:**
+
+1. A customer logs in and views a list of Restaurants. They can check in to the restaurant and see a list of options on the restaurant's page.
+2. A customer enters a message for their server, requesting additional water. The server sees the comment on the web page and attends to the customer.
+3. A customer clicks on the menu option. They are presented with a list of menu items to select from. Selected menu items are added to their ticket to be processed by the kitchen.
+
+**Web:**    
+
+1. A restaurant user visits our landing page and sign up their restaurant up on our service. They are taken to a sign up page where they enter their restaurant information. After signing up, they receive login credentials for their personal restaurant page. 
+2. A restaurant user visits their menu page which lists all their menu items. A menu item has a title, description and price. They can press a button to add a new menu item to the list.
+3. A restaurant user visits their order page. The order page lists all the current open tickets. A ticket displays what menu items have been ordered, the customer and their notes, and how long the ticket has been open. Closed tickets can also be searched for.
 
 ### Software Specifications
 
-All the technical stuff that we're doing goes here!
+**Backend**
 
-### Test Cases
+LAMP Stack  
+Database Diagram  
+![](http://i.imgur.com/9mXWDi7.png)
 
->Writing conceptual test cases against the use cases and functional requirements
-crystallizes your vision of how the software should behave under certain conditions. 
+**iOS**  
+Developed with Swift  
+Restaurant View  
+![](http://i.imgur.com/WO50dIt.png)  
+Call Server  
+![](http://i.imgur.com/ujcBIyR.png)  
+Restaurant List  
+![](http://i.imgur.com/ooMtay9.png)  
 
-### Priorities
+**Web**
 
->If it’s not clear which features you could defer during the
-all-too-common “rapid descoping phase” late in a project, you’re at risk from unprioritized
-requirements.
 
-## Non-Functional Requirements
+
