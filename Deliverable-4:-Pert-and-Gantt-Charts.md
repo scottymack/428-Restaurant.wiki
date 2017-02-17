@@ -1,8 +1,8 @@
 # Version 2.0
 
-# Pert Chart
+* Pert Chart
 
-# Gantt Chart
+* Gantt Chart
 
 
 # Version 1.0
