@@ -1,7 +1,7 @@
 # Version 2.0
 
 * Pert Chart
-![Pert Chart](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/PERT%20Diagram%20-%20New%20Page.png?raw=true)
+![Pert Chart](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/PERT%20Diagram%20-%20New%20Page%20(1).png?raw=true)
 
 
 * Gantt Chart
