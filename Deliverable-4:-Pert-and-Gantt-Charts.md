@@ -5,7 +5,7 @@
 
 
 * Gantt Chart
-
+![Gantt Chart](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/Gantt%20v2.png?raw=true)
 
 ***
 # Version 1.0
