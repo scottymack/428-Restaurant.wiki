@@ -5,6 +5,3 @@ The original design document can be found on google docs at the following link:
 
 A pdf can be found here:
 [Design Document on GitHub](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/inHouseDesignDocument.pdf)
-
-A png of the Design Doc:
-![Design Doc png](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/inHouseDesignDocument.png)
