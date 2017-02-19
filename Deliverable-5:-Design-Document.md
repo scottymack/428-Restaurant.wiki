@@ -12,11 +12,11 @@ A pdf can be found here:
 
 Markdown version of Design Document:
 
-Design Document
+# Design Document
 
 					
 
-inHouse
+## inHouse
 
 					
 
