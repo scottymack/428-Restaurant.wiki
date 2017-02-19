@@ -24,7 +24,7 @@ Austin Bolingbroke, Cody Davis, Danny Harding, Melanie Lambson, Scott McKenzie, 
 
 # Contents
 
-[[TOC]]
+NO TABLE OF CONTENTS IN MARKDOWN VERSION
 
 # Purpose of Document
 
