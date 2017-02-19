@@ -7,4 +7,4 @@ A pdf can be found here:
 [Design Document on GitHub](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/inHouseDesignDocument.pdf)
 
 A png of the Design Doc:
-[Design Document png](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/inHouseDesignDocument.png)
+![Design Doc png](https://github.com/scottymack/428-Restaurant/blob/master/Downloads/inHouseDesignDocument.png)
