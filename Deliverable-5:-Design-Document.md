@@ -1,5 +1,7 @@
 # Design Document
 
+The best way to view the design document is formatted and readable. Follow either of the links below to see such a version!
+
 The original design document can be found on google docs at the following link: 
 [Design Document on Google Docs](https://docs.google.com/document/d/1PulVpB636pUHptYZl7haXOx1rvZsbXcfz83PclXZUSQ/edit?usp=sharing)
 
