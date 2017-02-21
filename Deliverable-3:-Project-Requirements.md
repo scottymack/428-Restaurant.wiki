@@ -10,7 +10,7 @@ InHouse is a mobile platform for restaurants that allows customers to check in t
 
 An iOS application that logs in a user to display a list of restaurants. Once connected to a restaurant, the user can view and order off the menu, and pay their bill when they are finished.
 
-A webpage that restaurants will login to manage their menu items, customer tables, and open orders.
+A webpage where restaurants will login to manage their menu items, customer tables, and open orders.
 
 ### Objectives
 
