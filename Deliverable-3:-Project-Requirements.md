@@ -4,7 +4,13 @@
 
 ### Background
 
-InHouse is a mobile platform for restaurants that allows customers to check in to a location and have the complete restaurant experience from their mobile device. When customers check into a restaurant they can see a full menu, order food, and pay their bill all with InHouse. Restaurants will also use InHouse's cloud based web platform to manage their menus, view open tickets, and receive customer comments. InHouse moves the point of sale from large cash registers directly to the customer's mobile device, reducing the need for expensive or complicated equipment. 
+InHouse is a mobile platform for restaurants that allows customers to check in to a location and have the complete restaurant experience from their mobile device. When customers check into a restaurant they can see a full menu, order food, and pay their bill all with InHouse. Restaurants will also use InHouse's cloud based web platform to manage their menus, view open tickets, and receive customer comments. InHouse moves the point of sale from large cash registers directly to the customer's mobile device, reducing the need for expensive or complicated equipment.
+
+### Minimum Viable Product
+
+An iOS application that logs in a user to display a list of restaurants. Once connected to a restaurant, the user can view and order off the menu, and pay their bill when they are finished.
+
+A webpage that restaurants will login to manage their menu items, customer tables, and open orders.
 
 ### Objectives
 
@@ -19,28 +25,31 @@ InHouse is a mobile platform for restaurants that allows customers to check in t
 
 ### Major Features
 
-**App:**
-* Customer Sign Up and Login  
-* Lists Available Restaurants  
-* Check In At the Restaurant You Are At  
-* View Menu    
-* Order From the Menu    
-* Message or Call For Your Waiter    
-* View Your Current Order and Bill   
-* Pay Your Bill  
+**1. App:**
 
-**Web:**
-* Restaurant Sign Up and Login
-* Add Items to Menu
-* Add Customer to Bill and Table
-* View Messages Sent to Waiter
-* View Open Orders
-* Close Out and Process Customer Tickets
+1. Customer Sign Up and Login  
+2. Lists Available Restaurants  
+3. Check In At the Restaurant You Are At  
+4. View Menu    
+5. Order From the Menu    
+6. Message or Call For Your Waiter    
+7. View Your Current Order and Bill   
+8. Pay Your Bill  
 
-**Future Versions:**
-* Restaurant Reviews
-* Restaurant Info Page
-* Reservation System
+**2. Web:**
+
+1. Restaurant Sign Up and Login
+2. Add Items to Menu
+3. Add Customer to Bill and Table
+4. View Messages Sent to Waiter
+5. View Open Orders
+6. Close Out and Process Customer Tickets
+
+**3. Future Versions:**
+
+1. Restaurant Reviews
+2. Restaurant Info Page
+3. Reservation System
 
 ### Use Cases
 
