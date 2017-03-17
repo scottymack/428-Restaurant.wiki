@@ -1,12 +1,12 @@
 #DELIVERABLES
 
-([Deliverable 1: Our Wiki](https://github.com/scottymack/428-Restaurant/wiki))
+[Deliverable 1: Our Wiki](https://github.com/scottymack/428-Restaurant/wiki)
 
-([Deliverable 2: Organization Chart] (https://github.com/scottymack/428-Restaurant/wiki/Deliverable-2:-Organization-Chart))
+([Deliverable 2: Organization Chart](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-2:-Organization-Chart))
 
-[Deliverable 3: Project Requirements] (https://github.com/scottymack/428-Restaurant/wiki/Deliverable-3:-Project-Requirements)
+[Deliverable 3: Project Requirements](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-3:-Project-Requirements)
 
-[Deliverable 4: Pert and Gantt Charts] (https://github.com/scottymack/428-Restaurant/wiki/Deliverable-4:-Pert-and-Gantt-Charts)
+[Deliverable 4: Pert and Gantt Charts](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-4:-Pert-and-Gantt-Charts)
 
 [Deliverable 5: Design Document](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-5:-Design-Document)
 
